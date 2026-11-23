@@ -3,7 +3,7 @@
 set -eu
 
 DATA_DIR="$(dirname "$0")/../data"
-BASE_URL="https://pub-e682421888d945d684bcae889b0ec20.r2.dev/data"
+BASE_URL="https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
 
 mkdir -p "$DATA_DIR"
 
